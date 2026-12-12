@@ -1,0 +1,10 @@
+.env
+/vendor/
+/.vscode/
+/.idea/
+Thumbs.db
+/storage/logs/*
+/storage/backups/*
+/storage/invoices/*
+/public/uploads/*
+!.gitkeep
