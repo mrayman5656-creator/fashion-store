@@ -1,0 +1,11 @@
+USE fashion_store;
+
+CREATE TABLE IF NOT EXISTS tags (
+  id         BIGINT UNSIGNED NOT NULL AUTO_INCREMENT,
+  name_ar    VARCHAR(80) NOT NULL,
+  name_en    VARCHAR(80) NOT NULL,
+  slug       VARCHAR(100) NOT NULL,
+  created_at TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP,
+  PRIMARY KEY (id),
+  UNIQUE KEY uq_tags_slug (slug)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
